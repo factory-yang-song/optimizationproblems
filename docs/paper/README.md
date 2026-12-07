@@ -1,8 +1,12 @@
 # English manuscript and reproducible finite computation
 
+## Two-stage corollary for 1.55045
+
+The current coefficient is **1.55045** conditional on Theorem 1.1. A rescaled warped wavefront and a separate final order on 36 cells yield exact mass 1.550453205372615067… with zero unresolved angular boxes. [Proof, inputs and replay commands](triangle-155045/README.md)
+
 ## Warped-wavefront corollary
 
-The current coefficient is **1.54509** conditional on Theorem 1.1. A triangular correction changes the square-root order, and an integer polygonal enclosure verifies all root boxes and slope intervals. [Proof, input and complete replay](warped-wavefront/README.md)
+The earlier coefficient **1.54509** uses a triangular correction to the square-root order. An integer polygonal enclosure verifies all root boxes and slope intervals. [Proof, input and complete replay](warped-wavefront/README.md)
 
 ## Wavefront corollary for 1.517
 

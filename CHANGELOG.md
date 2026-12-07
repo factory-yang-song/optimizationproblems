@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-07 — Two-stage corollary for 1.55045
+
+A rescaled warped wavefront, a northeast density increase and a final 36-cell triangular region give exact mass 4961450257192368217/3200000000000000000. All three geometric covers close. Under Theorem 1.1 of the unrefereed manuscript, this yields at least ceil(1.55045 n) points for every sufficiently large integer n. The release includes the input, proof and reproduction commands. [Two-stage corollary](docs/paper/triangle-155045/README.md)
+
 ## 2026-12-06 — Warped-wavefront corollary for 1.54509
 
 The 20 by 20 clock correction and integer angular enclosure give a conditional coefficient of 1.54509 via Theorem 1.1. Every root box passed. [Inputs, cover statistics and replay](docs/paper/warped-wavefront/README.md)

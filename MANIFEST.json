@@ -1,7 +1,7 @@
 {
   "scope": "All distributed files except this manifest, including the frozen Lean snapshot, manuscripts and corollaries, the wavefront density and verifier, and the finite-grid point sets and certificates. Excludes temporary build products.",
   "snapshot_id": "2026-11-10-audited-2",
-  "publication_edition": "2026-12-05-public-17-wavefront-corollary",
+  "publication_edition": "2026-12-07-public-18-two-stage-155045",
   "files": [
     {
       "path": ".gitattributes",
@@ -20,8 +20,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 8145,
-      "sha256": "dfadd17be4f80b0def96e2185f62434d4ced26818da00929d9a476fb6afc80d5"
+      "bytes": 10345,
+      "sha256": "4f0cf86a8f12f60cae5bdd7f29be50e17d68d7636cdf4ea3f37cea8e1e7fe372"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -11475,8 +11475,8 @@
     },
     {
       "path": "docs/paper/README.md",
-      "bytes": 6052,
-      "sha256": "41da59231872b09c8b16eff95ffb830c111d52e1a86e084ee0aa3e1e6edca0cb"
+      "bytes": 6844,
+      "sha256": "85e181943dc45877209d11b0264efd59876396f9f9407f25144796aa63796daf"
     },
     {
       "path": "docs/paper/README.txt",
@@ -11564,6 +11564,91 @@
       "sha256": "dc27d079e362caeee85d02d50673a35e3b0f379d82d731a7eafe6b2f665e6bbe"
     },
     {
+      "path": "docs/paper/triangle-155045/base_cover.py",
+      "bytes": 4778,
+      "sha256": "a0a81529401d066f162abb37c51d75171b43607b0fdacf50f7e7a25e2b781776"
+    },
+    {
+      "path": "docs/paper/triangle-155045/base_record.json",
+      "bytes": 8241,
+      "sha256": "6308b6edb1cdc445643e50ab2d2f783a8f5e8154571985f63d24ff4e44e5265e"
+    },
+    {
+      "path": "docs/paper/triangle-155045/northeast_cover.py",
+      "bytes": 4266,
+      "sha256": "a42320fec79b5ee3b51eb5884597d066107434b694595017f391a8dec611144e"
+    },
+    {
+      "path": "docs/paper/triangle-155045/README.md",
+      "bytes": 7191,
+      "sha256": "a8a3699b11b8044dec86b382519dde908671a614e626e2217943551744cec4f7"
+    },
+    {
+      "path": "docs/paper/triangle-155045/triangle_cover.py",
+      "bytes": 12757,
+      "sha256": "c02e63794d801c45b939dd25e4a24ba5d2549e48b952e5e6e46d899f1d0e8abc"
+    },
+    {
+      "path": "docs/paper/triangle-155045/triangle_input.json",
+      "bytes": 1257,
+      "sha256": "dfd4d237a1c862b23e8751693e0c317fb588ec4a309930c2c89a443096b71704"
+    },
+    {
+      "path": "docs/paper/triangle-155045/triangle_record.json",
+      "bytes": 1624,
+      "sha256": "796670a1432b30357a2577d264052984cb7d4881a185c1def81e8a58ebf33450"
+    },
+    {
+      "path": "docs/paper/warped-wavefront/10-grid/input.json",
+      "bytes": 7345,
+      "sha256": "49191d7cde4ffc4488ba9c5b3b0339906aebe0163cf4c342cd2b22c4da17fe57"
+    },
+    {
+      "path": "docs/paper/warped-wavefront/10-grid/record.json",
+      "bytes": 3998,
+      "sha256": "695a41ec4c8ae0292fb47487e0d22b288eb382cc65f9aaec1fe80d8725d7d3bf"
+    },
+    {
+      "path": "docs/paper/warped-wavefront/clock_geometry.py",
+      "bytes": 2617,
+      "sha256": "f3725ef6a046f5c684f461e3632fe7d624a37d406b15c4f9dae08e157543d6a5"
+    },
+    {
+      "path": "docs/paper/warped-wavefront/controls.py",
+      "bytes": 3769,
+      "sha256": "1982de02d7591f1d792ad8b7dc4fdf3c1dfefbc11d6090117367b923a123c84e"
+    },
+    {
+      "path": "docs/paper/warped-wavefront/enclose.py",
+      "bytes": 11075,
+      "sha256": "4a5c39b1a4c66c778387c1019b4428bde666ea9a501ce964885e2a28dd76fd23"
+    },
+    {
+      "path": "docs/paper/warped-wavefront/input.json",
+      "bytes": 11847,
+      "sha256": "a74cb600c6b2e4e6371d35a6803a5e3536f44116011e499d840e64e9e07f02e1"
+    },
+    {
+      "path": "docs/paper/warped-wavefront/order_witness.py",
+      "bytes": 4633,
+      "sha256": "65da97cc331a9e827ef1813730df6a2d31789f25406563028d44bfa6c3f66d3b"
+    },
+    {
+      "path": "docs/paper/warped-wavefront/README.md",
+      "bytes": 11730,
+      "sha256": "8f74d25f332d92f0d32a6b72d01d17f9cb92e5677a1d50af65e9b2268d7c6860"
+    },
+    {
+      "path": "docs/paper/warped-wavefront/record.json",
+      "bytes": 4037,
+      "sha256": "b4134a1588d5d99fd46cf421c343732b039be48363ceb6decc662c844ce15b9d"
+    },
+    {
+      "path": "docs/paper/warped-wavefront/verify.py",
+      "bytes": 6494,
+      "sha256": "72790d15388cc7709a897e3d9d5cc01d89c6c5ee6fcfaf8e280f6df560917741"
+    },
+    {
       "path": "docs/paper/wavefront/density.json",
       "bytes": 2699,
       "sha256": "6d45e8a9f2b7043c4756ff508b40f6a3e5fbcf5e8b8f3be62874ef1d4c8db2d6"
@@ -11575,13 +11660,28 @@
     },
     {
       "path": "docs/paper/wavefront/replay.py",
-      "bytes": 9346,
-      "sha256": "f65a883db85ac6b80b2dce95bbe89d7fdf75c053181998460134ed9c0022d5b6"
+      "bytes": 9431,
+      "sha256": "cfe8356a3ea90ef7098292409b22e80375c4faca37ca1fc186fcdafa7df8d79d"
+    },
+    {
+      "path": "docs/paper/wavefront-1517/certificate.json",
+      "bytes": 21126,
+      "sha256": "40b567fbd26518289eb2a6c0b0b47c73cb3abc827e3c4c4cec281417d242fa0c"
+    },
+    {
+      "path": "docs/paper/wavefront-1517/README.md",
+      "bytes": 3144,
+      "sha256": "342c9c49e3dd148edd11ed4c78e941eb95d9552e35a9915cbd5fa48ab310f4eb"
+    },
+    {
+      "path": "docs/paper/wavefront-1517/verify.py",
+      "bytes": 3648,
+      "sha256": "dc61b8cfd4de851a94723bdd5b75ae49cd959da3523ed4dc2646e8e98d773212"
     },
     {
       "path": "docs/REPRODUCING.md",
-      "bytes": 12824,
-      "sha256": "57327ac08cbd323d8d7a4788d45e93083f6759a832ca9c2bf507d327228bbf4a"
+      "bytes": 13508,
+      "sha256": "1f8aa3e8a4d1c93d648c9108a5e8a3fa9e15bf6d57cb60817f153113d588a922"
     },
     {
       "path": "docs/research-notes/finite-exchanges/data/cover-10009-10002.csv.gz",
@@ -11705,13 +11805,28 @@
     },
     {
       "path": "docs/research-notes/README.md",
-      "bytes": 1051,
-      "sha256": "7f4621f80a1eb3bb69057cb86ba639b34e7e7eb298d8f1f0e43452fabcf1b899"
+      "bytes": 1307,
+      "sha256": "0485a5de8101a0fc44e97f0e143857f20e8bbe99641b006f532969b799b91275"
     },
     {
       "path": "docs/research-notes/second-followup/SECOND_FOLLOWUP_FOR_REVIEW_JA.txt",
       "bytes": 76402,
       "sha256": "84b588b57cabfeedc51d817fa9549621e2f55eee1cc970b452ee8cfc7922097f"
+    },
+    {
+      "path": "docs/research-notes/warped-density-40/candidate.json",
+      "bytes": 30274,
+      "sha256": "89105d559add2183b4966584bfc12532aca69bfe042108d00249102445fc102b"
+    },
+    {
+      "path": "docs/research-notes/warped-density-40/check_boxes.py",
+      "bytes": 5452,
+      "sha256": "1da82cf4f9ede0de928338297ac630c3eafd86b052949685bc25bcc005b05afe"
+    },
+    {
+      "path": "docs/research-notes/warped-density-40/README.md",
+      "bytes": 2100,
+      "sha256": "c7378f344c289c775cd47b8ae8418df2b9ff954741946052ec51fa91e064177d"
     },
     {
       "path": "evidence/481-progress/NoThreeLine481.AngularBounds.json",
@@ -44875,18 +44990,18 @@
     },
     {
       "path": "publication.json",
-      "bytes": 3212,
-      "sha256": "1eb7338ae69a71046c721cb876101f08ffb7814e5827ce3f830c6931df7eebef"
+      "bytes": 3632,
+      "sha256": "b23b067f8d60648265eede1fbdfad23bedfdbdff50f87f197a3cc92b65389735"
     },
     {
       "path": "README.md",
-      "bytes": 4695,
-      "sha256": "3aff3f16d382bc2ee37914a011976ced212da8b5fdf8993591cb06a788937322"
+      "bytes": 4662,
+      "sha256": "265852676612c81ac895f9daabd194d9244acda51518b96171cc09b50204c188"
     },
     {
       "path": "README_JA.md",
-      "bytes": 5334,
-      "sha256": "d6cd56e2a17bea9e48be36d7fc1110300950dd4ed7ea83a13455ffe86f28f252"
+      "bytes": 5225,
+      "sha256": "318eaa8feacf9f23f44d06921d3e2b6863e42eadf5d51e590389080da51dc058"
     },
     {
       "path": "scripts/build_snapshot.py",
