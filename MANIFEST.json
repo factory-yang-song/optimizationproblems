@@ -11454,6 +11454,16 @@
       "sha256": "9c9138c1968900b9c74ecf2b5c0bb94a278afafd1ca99926e5d8daad97b2ba73"
     },
     {
+      "path": "docs/paper/late-cells/late_cover.py",
+      "bytes": 5326,
+      "sha256": "5ad93d64feb0992787d87c7c6584d457e9ed362551e7eadaa7571fe601bf8ae5"
+    },
+    {
+      "path": "docs/paper/late-cells/README.md",
+      "bytes": 8953,
+      "sha256": "02f59dde1ba5189639548c6b43509b6e3fbba0c17e2dcce3c026a9aa6ba1eb68"
+    },
+    {
       "path": "docs/paper/LICENSE",
       "bytes": 1095,
       "sha256": "57a262106c07619934af96160ec4e399d7eb4ea26c235bfdc06391cd645e9d17"
